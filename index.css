@@ -1,0 +1,90 @@
+/*Reset default margin*/
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+img{
+    width: 60px;
+    border-radius: 11px;
+}
+.nav{
+    display: flex;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+nav{
+    display: flex;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+/*Body styling*/
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image:url(IMG-20260304-WA0023.jpg);
+    background-size: cover;
+    color: white;
+    line-height: 1.6;
+    font-display: fallback;
+}
+
+
+
+/*Header*/
+header{
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: dotted;
+}
+
+/*Sections*/
+section{
+    padding: 30px 20px;
+    max-width: 800px;
+    margin: auto;
+    color: darkgoldenrod;
+}
+
+/*Section Titles*/
+h2{
+    margin-bottom: 10px;
+    color: chocolate;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*Project Cards*/
+.project-card{
+    padding: 40px;
+    margin-top: 20px;
+    border-radius: 7px;
+    font-size: medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-display: fallback;
+    color: burlywood;
+
+}
+
+/*Contact*/
+.contact{
+    text-align: center;
+    color: darkgoldenrod;
+    font-family: fantasy;
+} 
+
+
+/*Footer*/
+footer{
+    text-align: center;
+    padding: 20px;
+    color: coral;
+    margin-top: 30px;
+   font-family: 'Times New Roman', Times, serif; 
+}
+
